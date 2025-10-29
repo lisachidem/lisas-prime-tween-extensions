@@ -1,0 +1,17 @@
+{
+    "name": "lisachidem.primetweenextensions.editor",
+    "rootNamespace": "",
+    "references": [
+        "GUID:80ecb87cae9c44d19824e70ea7229748",
+        "GUID:fff81e4cbdd8d444da2f5085c9986de3"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

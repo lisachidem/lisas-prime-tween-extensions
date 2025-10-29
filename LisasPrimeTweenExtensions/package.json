@@ -1,0 +1,19 @@
+{
+  "name": "com.lisachidem.primetweenextensions",
+  "version": "1.0.0",
+  "displayName": "Lisa's Prime Tween Extensions",
+  "description": "A package for all of my prime tween extensions",
+  "unity": "2019.1",
+  "unityRelease": "0f1",
+  "keywords": [
+    "UI",
+    "Custom",
+    "PrimeTween",
+    "TextMeshPro"
+  ],
+  "author": {
+    "name": "Lisa Chidem",
+    "email": "lisasmagicalcult@gmail.com",
+    "url": "https://lisachidem.neocities.org/"
+  }
+}
